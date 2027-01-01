@@ -36,7 +36,7 @@
 One HTML file of vanilla JavaScript. Data is saved in <code>localStorage</code>, charts use Chart.js 4.4.1 from cdnjs. Currency can be switched between $ and ₽. Five colour themes, light and dark.
 
 > [!WARNING]
-> **This app is vibe coded.**
+> **This app is vibe coded under supervision. Praise Claude.**
 
 ---
 
